@@ -1,0 +1,211 @@
+units:
+  kx: 17.5
+  ky: 17.5
+  px: kx + 3
+  py: ky + 3
+  mcu_deck: 21.5
+  thumb_flare: 1.3915
+  top_extra: 3
+  edge_inset: 2.6
+  pcb_drop: -2.0
+
+points:
+  zones:
+    matrix:
+      anchor:
+        shift: [100, -100]
+      key:
+        padding: 1ky
+        spread: 1kx
+      columns:
+        outer:
+          key.column_net: P031
+        pinky:
+          key.stagger: 0.0ky
+          key.column_net: P029
+        ring:
+          key.stagger: 0.35ky
+          key.column_net: P002
+        middle:
+          key.stagger: 0.25ky
+          key.column_net: P115
+        index:
+          key.stagger: -0.25ky
+          key.column_net: P113
+        inner:
+          key.stagger: 0.0ky
+          key.column_net: P111
+      rows:
+        bottom:
+          row_net: P100
+        home:
+          row_net: P024
+        top:
+          row_net: P022
+
+    thumbs:
+      key:
+        padding: 1ky
+        spread: 1kx
+      anchor:
+        ref: matrix_inner_bottom
+        shift: [-1.25kx, -1.1ky]
+      columns:
+        inner_thumb:
+          key.column_net: P115
+          key.splay: 0
+        mid_thumb:
+          key.column_net: P113
+          key.splay: -8
+          key.shift: [0.06kx, -0.04ky]
+        outer_thumb:
+          key.column_net: P111
+          key.splay: -8
+          key.shift: [0.16kx, 0.14ky]
+          key.tags:
+            - tall_thumb
+      rows:
+        cluster:
+          row_net: P011
+
+outlines:
+  switch_holes:
+    - what: rectangle
+      where: true
+      size: [14, 14]
+
+  keycap_preview:
+    - what: rectangle
+      where: -tall_thumb
+      size: [kx - 1.0, ky - 1.0]
+    - what: rectangle
+      where: tall_thumb
+      size: [kx - 1.0, (1.5 * ky) - 1.0]
+
+  mcu_box:
+    - what: rectangle
+      where:
+        ref: matrix_inner_top
+        shift: [0.5kx + 11.25, -0.45ky]
+      size: [18, 33]
+
+  top_left_diode_bank:
+    - what: rectangle
+      where:
+        ref: matrix_outer_top
+        shift: [0.5kx + 3.5, 0.5ky + 5.2]
+      size: [26, 7.5]
+
+  expansion_header_box:
+    - what: rectangle
+      where:
+        ref: matrix_inner_bottom
+        shift: [0.5kx + 11.25, 0.05ky]
+      size: [14, 3.5]
+
+  pcb_perimeter:
+    - what: polygon
+      operation: stack
+      fillet: 2.5
+      points:
+        # 1. Top edge
+        - ref: matrix_outer_top
+          shift: [-0.5px, 0.5py + 0.6ky + top_extra + pcb_drop]
+        - ref: matrix_inner_top
+          shift: [0.5px + mcu_deck, 0.5py + 0.25ky + top_extra + pcb_drop]
+
+        # 2. Right vertical edge down to tall thumb
+        - ref: thumbs_outer_thumb_cluster
+          shift: [0.5px + thumb_flare, 0.75py + pcb_drop]
+
+        # 3. Thumb bottom wrap (extended 2.2mm at the corners for Edge Screws #4 & #5)
+        - ref: thumbs_outer_thumb_cluster
+          shift: [0.5px + thumb_flare, -0.75py - 2.2]
+        - ref: thumbs_outer_thumb_cluster
+          shift: [-0.2px, -0.75py - 2.2]
+        - ref: thumbs_mid_thumb_cluster
+          shift: [0, -0.5py - 1.5]
+        - ref: thumbs_inner_thumb_cluster
+          shift: [-0.5px - 1.5, -0.5py - 2.2]
+
+        # 4. Inner thumb left edge up to matrix bottom
+        - ref: thumbs_inner_thumb_cluster
+          shift: [-0.5px - 1.5, 0.5py - 1.25 + pcb_drop]
+
+        # 5. Matrix bottom
+        - ref: matrix_ring_bottom
+          shift: [-0.5px + 3, -0.5py + pcb_drop]
+        - ref: matrix_pinky_bottom
+          shift: [0.5px, -0.5py - 1.5 + pcb_drop]
+        - ref: matrix_outer_bottom
+          shift: [-0.5px, -0.5py - 1.5 + pcb_drop]
+
+  # 5x Outer-Edge Corner M2 Mounting Holes
+  mounting_holes:
+    # 1. Top-Left Outer Corner
+    - what: circle
+      radius: 1.1
+      where:
+        ref: matrix_outer_top
+        shift: [-0.5px + edge_inset, 0.5py + 0.6ky + top_extra + pcb_drop - edge_inset]
+    # 2. Top-Right Outer Corner
+    - what: circle
+      radius: 1.1
+      where:
+        ref: matrix_inner_top
+        shift: [0.5px + mcu_deck - edge_inset, 0.5py + 0.25ky + top_extra + pcb_drop - edge_inset]
+    # 3. Bottom-Left Outer Corner
+    - what: circle
+      radius: 1.1
+      where:
+        ref: matrix_outer_bottom
+        shift: [-0.4kx, -0.5py - 1.5 + pcb_drop + edge_inset]
+    # 4. Bottom-Inner Thumb Edge Corner
+    - what: circle
+      radius: 1.1
+      where:
+        ref: thumbs_inner_thumb_cluster
+        shift: [-0.5px - 1.5 + edge_inset, -0.5py - 2.2 + edge_inset]
+    # 5. Bottom-Right Outer Thumb Edge Corner
+    - what: circle
+      radius: 1.1
+      where:
+        ref: thumbs_outer_thumb_cluster
+        shift: [0.5px + thumb_flare - edge_inset, -0.75py - 2.2 + edge_inset]
+
+  # Top PETG "Between-Switches Only" Web
+  switch_web_hull:
+    - what: rectangle
+      where: -tall_thumb
+      size: [kx, ky]
+      fillet: 1.5
+    - what: rectangle
+      where: tall_thumb
+      size: [kx, 1.5 * ky]
+      fillet: 1.5
+
+  top_switch_web:
+    - name: switch_web_hull
+    - operation: subtract
+      name: switch_holes
+
+  # Bottom Leg/Base Plate DXF
+  bottom_plate:
+    - name: pcb_perimeter
+    - operation: subtract
+      name: mounting_holes
+
+  visual_check:
+    - name: pcb_perimeter
+    - operation: stack
+      name: keycap_preview
+    - operation: stack
+      name: switch_holes
+    - operation: stack
+      name: mcu_box
+    - operation: stack
+      name: top_left_diode_bank
+    - operation: stack
+      name: expansion_header_box
+    - operation: stack
+      name: mounting_holes

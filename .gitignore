@@ -1,0 +1,25 @@
+# Ergogen build outputs
+ergogen/output/
+output/
+
+# KiCad backups, autosaves, locks, and caches
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_prl
+*.lck
+~*.lck
+*.bak
+*.bck
+fp-info-cache
+_autosave-*
+
+# CAD temp and backup files
+*.FCBak
+*.FCStd1
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
