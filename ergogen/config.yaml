@@ -1,11 +1,11 @@
 units:
-  kx: 17.5
-  ky: 17.5
+  kx: 19.05
+  ky: 19.05
   px: kx + 3
   py: ky + 3
   mcu_deck: 21.5
-  thumb_flare: 1.3915
-  top_extra: 3
+  thumb_flare: 0.159
+  top_extra: 1.5
   edge_inset: 2.6
   pcb_drop: -2.0
 
@@ -86,22 +86,20 @@ outlines:
     - what: rectangle
       where:
         ref: matrix_inner_top
-        shift: [0.5kx + 11.25, -0.45ky]
+        shift: [0.5kx + 11.25, -2.2125]
       size: [18, 33]
 
-  top_left_diode_bank:
-    - what: rectangle
-      where:
-        ref: matrix_outer_top
-        shift: [0.5kx + 3.5, 0.5ky + 5.2]
-      size: [26, 7.5]
-
-  expansion_header_box:
+  encoder_preview:
     - what: rectangle
       where:
         ref: matrix_inner_bottom
-        shift: [0.5kx + 11.25, 0.05ky]
-      size: [14, 3.5]
+        shift: [0.5kx + 11.25, 7.33]
+      size: [12, 12.5]
+    - what: circle
+      where:
+        ref: matrix_inner_bottom
+        shift: [0.5kx + 11.25, 7.33]
+      radius: 9.0
 
   pcb_perimeter:
     - what: polygon
@@ -118,19 +116,19 @@ outlines:
         - ref: thumbs_outer_thumb_cluster
           shift: [0.5px + thumb_flare, 0.75py + pcb_drop]
 
-        # 3. Thumb bottom wrap (extended 2.2mm at the corners for Edge Screws #4 & #5)
+        # 3. Tight thumb bottom wrap (uniform 2.0mm rim)
         - ref: thumbs_outer_thumb_cluster
-          shift: [0.5px + thumb_flare, -0.75py - 2.2]
+          shift: [0.5px + thumb_flare, -0.75py]
         - ref: thumbs_outer_thumb_cluster
-          shift: [-0.2px, -0.75py - 2.2]
+          shift: [-0.2px, -0.75py]
         - ref: thumbs_mid_thumb_cluster
-          shift: [0, -0.5py - 1.5]
+          shift: [0, -0.5py]
         - ref: thumbs_inner_thumb_cluster
-          shift: [-0.5px - 1.5, -0.5py - 2.2]
+          shift: [-0.5px, -0.5py]
 
         # 4. Inner thumb left edge up to matrix bottom
         - ref: thumbs_inner_thumb_cluster
-          shift: [-0.5px - 1.5, 0.5py - 1.25 + pcb_drop]
+          shift: [-0.5px, 0.5py - 1.25 + pcb_drop]
 
         # 5. Matrix bottom
         - ref: matrix_ring_bottom
@@ -148,30 +146,30 @@ outlines:
       where:
         ref: matrix_outer_top
         shift: [-0.5px + edge_inset, 0.5py + 0.6ky + top_extra + pcb_drop - edge_inset]
-    # 2. Top-Right Outer Corner
+    # 2. Top-Right Edge (left of MCU, level with Top-Left)
     - what: circle
       radius: 1.1
       where:
         ref: matrix_inner_top
-        shift: [0.5px + mcu_deck - edge_inset, 0.5py + 0.25ky + top_extra + pcb_drop - edge_inset]
+        shift: [0.5kx - 1.75, 0.5py + 0.25ky + top_extra + pcb_drop - edge_inset]
     # 3. Bottom-Left Outer Corner
     - what: circle
       radius: 1.1
       where:
         ref: matrix_outer_bottom
-        shift: [-0.4kx, -0.5py - 1.5 + pcb_drop + edge_inset]
-    # 4. Bottom-Inner Thumb Edge Corner
+        shift: [-0.5px + edge_inset, -0.5py - 1.5 + pcb_drop + edge_inset]
+    # 4. Bottom-Middle (dead-centered under middle_bottom, level with #5)
     - what: circle
       radius: 1.1
       where:
-        ref: thumbs_inner_thumb_cluster
-        shift: [-0.5px - 1.5 + edge_inset, -0.5py - 2.2 + edge_inset]
-    # 5. Bottom-Right Outer Thumb Edge Corner
+        ref: matrix_middle_bottom
+        shift: [0, -0.25ky - 0.5py + pcb_drop + 4.38]
+    # 5. Top-Right of Thumb Cluster (on right edge above outer_thumb, level with #4)
     - what: circle
       radius: 1.1
       where:
-        ref: thumbs_outer_thumb_cluster
-        shift: [0.5px + thumb_flare - edge_inset, -0.75py - 2.2 + edge_inset]
+        ref: matrix_inner_bottom
+        shift: [0.5px + mcu_deck - edge_inset, -0.5py + pcb_drop + 4.38]
 
   # Top PETG "Between-Switches Only" Web
   switch_web_hull:
@@ -204,8 +202,6 @@ outlines:
     - operation: stack
       name: mcu_box
     - operation: stack
-      name: top_left_diode_bank
-    - operation: stack
-      name: expansion_header_box
+      name: encoder_preview
     - operation: stack
       name: mounting_holes
