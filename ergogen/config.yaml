@@ -43,20 +43,22 @@ points:
         padding: 1ky
         spread: 1kx
       anchor:
-        ref: matrix_inner_bottom
-        shift: [-1.0kx, -1.1ky]
+        ref: matrix_outer_bottom
+        shift: [70.2116, -15.0000]
       columns:
         inner_thumb:
           key.column_net: P115
           key.splay: 0
         mid_thumb:
           key.column_net: P113
-          key.splay: -6
-          key.shift: [1.211, -1.239]
+          key.splay: -12
+          key.shift: [2.2392, -1.7669]
         outer_thumb:
           key.column_net: P111
-          key.splay: -6
-          key.shift: [2.414, -2.315]
+          key.splay: -12
+          key.shift: [4.7968, 1.7329]
+          key.tags:
+            - tall_thumb
       rows:
         cluster:
           row_net: P011
@@ -69,8 +71,11 @@ outlines:
 
   keycap_preview:
     - what: rectangle
-      where: true
+      where: -tall_thumb
       size: [kx - 1.0, ky - 1.0]
+    - what: rectangle
+      where: tall_thumb
+      size: [kx - 1.0, (1.5 * ky) - 1.0]
 
   mcu_box:
     - what: rectangle
@@ -91,7 +96,7 @@ outlines:
         shift: [1.0kx, 3.7875]
       radius: 9.0
 
-  # Apple Continuous (G2, R=6.0 mm) main corners + zero-rim T3 thumb arc
+  # Apple Continuous (G2, R=6.0 mm) main corners + 0.75 mm wrapped Corne thumb arc
   pcb_perimeter:
     - what: polygon
       operation: stack
@@ -187,129 +192,89 @@ outlines:
         - ref: matrix_outer_bottom
           shift: [127.825, 52.883]
         - ref: matrix_outer_bottom
-          shift: [127.825, -4.015]
+          shift: [127.825, -9.705]
         - ref: matrix_outer_bottom
-          shift: [127.800, -4.204]
+          shift: [127.821, -9.810]
         - ref: matrix_outer_bottom
-          shift: [127.727, -4.380]
+          shift: [127.810, -9.914]
         - ref: matrix_outer_bottom
-          shift: [127.611, -4.531]
+          shift: [127.792, -10.017]
         - ref: matrix_outer_bottom
-          shift: [127.460, -4.647]
+          shift: [127.767, -10.118]
         - ref: matrix_outer_bottom
-          shift: [127.284, -4.720]
+          shift: [127.735, -10.218]
         - ref: matrix_outer_bottom
-          shift: [127.095, -4.745]
+          shift: [127.695, -10.315]
         - ref: matrix_outer_bottom
-          shift: [127.034, -4.745]
+          shift: [116.508, -35.443]
         - ref: matrix_outer_bottom
-          shift: [126.846, -4.770]
+          shift: [116.337, -35.721]
         - ref: matrix_outer_bottom
-          shift: [126.670, -4.843]
+          shift: [116.100, -35.946]
         - ref: matrix_outer_bottom
-          shift: [126.518, -4.959]
+          shift: [115.814, -36.102]
         - ref: matrix_outer_bottom
-          shift: [126.403, -5.110]
+          shift: [115.496, -36.178]
         - ref: matrix_outer_bottom
-          shift: [126.330, -5.286]
+          shift: [115.170, -36.169]
         - ref: matrix_outer_bottom
-          shift: [126.305, -5.475]
+          shift: [114.857, -36.077]
         - ref: matrix_outer_bottom
-          shift: [126.305, -12.297]
+          shift: [98.608, -28.842]
         - ref: matrix_outer_bottom
-          shift: [126.304, -12.338]
+          shift: [98.528, -28.808]
         - ref: matrix_outer_bottom
-          shift: [126.301, -12.380]
+          shift: [98.447, -28.777]
         - ref: matrix_outer_bottom
-          shift: [126.297, -12.422]
+          shift: [98.364, -28.749]
         - ref: matrix_outer_bottom
-          shift: [126.291, -12.463]
+          shift: [98.281, -28.723]
         - ref: matrix_outer_bottom
-          shift: [126.283, -12.505]
+          shift: [98.196, -28.700]
         - ref: matrix_outer_bottom
-          shift: [122.926, -28.297]
+          shift: [98.111, -28.681]
         - ref: matrix_outer_bottom
-          shift: [122.814, -28.589]
+          shift: [79.993, -24.830]
         - ref: matrix_outer_bottom
-          shift: [122.617, -28.832]
+          shift: [79.907, -24.813]
         - ref: matrix_outer_bottom
-          shift: [122.355, -29.002]
+          shift: [79.821, -24.799]
         - ref: matrix_outer_bottom
-          shift: [122.053, -29.083]
+          shift: [79.734, -24.789]
         - ref: matrix_outer_bottom
-          shift: [121.740, -29.067]
+          shift: [79.648, -24.781]
         - ref: matrix_outer_bottom
-          shift: [105.888, -25.697]
+          shift: [79.560, -24.777]
         - ref: matrix_outer_bottom
-          shift: [105.871, -25.694]
+          shift: [79.473, -24.775]
         - ref: matrix_outer_bottom
-          shift: [105.854, -25.690]
+          shift: [61.687, -24.775]
         - ref: matrix_outer_bottom
-          shift: [105.837, -25.685]
+          shift: [61.363, -24.732]
         - ref: matrix_outer_bottom
-          shift: [105.820, -25.680]
+          shift: [61.062, -24.608]
         - ref: matrix_outer_bottom
-          shift: [105.803, -25.676]
+          shift: [60.803, -24.409]
         - ref: matrix_outer_bottom
-          shift: [104.093, -25.152]
+          shift: [60.604, -24.150]
         - ref: matrix_outer_bottom
-          shift: [104.056, -25.142]
+          shift: [60.479, -23.849]
         - ref: matrix_outer_bottom
-          shift: [104.019, -25.133]
+          shift: [60.437, -23.525]
         - ref: matrix_outer_bottom
-          shift: [103.981, -25.125]
+          shift: [60.437, -16.325]
         - ref: matrix_outer_bottom
-          shift: [103.944, -25.119]
+          shift: [60.385, -15.937]
         - ref: matrix_outer_bottom
-          shift: [103.905, -25.114]
+          shift: [60.236, -15.575]
         - ref: matrix_outer_bottom
-          shift: [86.895, -23.326]
+          shift: [59.997, -15.264]
         - ref: matrix_outer_bottom
-          shift: [86.875, -23.324]
+          shift: [59.687, -15.026]
         - ref: matrix_outer_bottom
-          shift: [86.856, -23.321]
+          shift: [59.325, -14.876]
         - ref: matrix_outer_bottom
-          shift: [86.836, -23.318]
-        - ref: matrix_outer_bottom
-          shift: [86.817, -23.315]
-        - ref: matrix_outer_bottom
-          shift: [86.797, -23.311]
-        - ref: matrix_outer_bottom
-          shift: [84.925, -22.926]
-        - ref: matrix_outer_bottom
-          shift: [84.885, -22.918]
-        - ref: matrix_outer_bottom
-          shift: [84.845, -22.912]
-        - ref: matrix_outer_bottom
-          shift: [84.804, -22.908]
-        - ref: matrix_outer_bottom
-          shift: [84.764, -22.906]
-        - ref: matrix_outer_bottom
-          shift: [84.723, -22.905]
-        - ref: matrix_outer_bottom
-          shift: [68.575, -22.905]
-        - ref: matrix_outer_bottom
-          shift: [68.266, -22.856]
-        - ref: matrix_outer_bottom
-          shift: [67.987, -22.714]
-        - ref: matrix_outer_bottom
-          shift: [67.766, -22.493]
-        - ref: matrix_outer_bottom
-          shift: [67.624, -22.214]
-        - ref: matrix_outer_bottom
-          shift: [67.575, -21.905]
-        - ref: matrix_outer_bottom
-          shift: [67.575, -15.825]
-        - ref: matrix_outer_bottom
-          shift: [67.526, -15.516]
-        - ref: matrix_outer_bottom
-          shift: [67.384, -15.237]
-        - ref: matrix_outer_bottom
-          shift: [67.163, -15.016]
-        - ref: matrix_outer_bottom
-          shift: [66.884, -14.874]
-        - ref: matrix_outer_bottom
-          shift: [66.575, -14.825]
+          shift: [58.937, -14.825]
 
   # 5x Outer-Edge M2 Mounting Holes
   mounting_holes:
@@ -336,19 +301,23 @@ outlines:
       radius: 1.1
       where:
         ref: matrix_outer_bottom
-        shift: [61.975, -11.925]
-    # 5. Right Edge (above Thumb 3 step-in)
+        shift: [55.987, -11.925]
+    # 5. Right Edge (between EC11 and Thumb 3)
     - what: circle
       radius: 1.1
       where:
         ref: matrix_outer_bottom
-        shift: [124.825, -0.445]
+        shift: [124.000, -4.750]
 
   # Top PETG "Between-Switches Only" Web
   switch_web_hull:
     - what: rectangle
-      where: true
+      where: -tall_thumb
       size: [kx, ky]
+      fillet: 1.5
+    - what: rectangle
+      where: tall_thumb
+      size: [kx, 1.5 * ky]
       fillet: 1.5
 
   top_switch_web:
