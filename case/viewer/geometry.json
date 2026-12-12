@@ -1,0 +1,777 @@
+{
+  "board": {
+    "width": 133.4,
+    "height": 87.326,
+    "pcbThickness": 1.6,
+    "cx": 66.7,
+    "cz": 43.663
+  },
+  "perimeter": [
+    [
+      2.099,
+      24.637
+    ],
+    [
+      -62.2,
+      24.637
+    ],
+    [
+      -63.142,
+      24.617
+    ],
+    [
+      -63.738,
+      24.556
+    ],
+    [
+      -64.24,
+      24.455
+    ],
+    [
+      -64.679,
+      24.314
+    ],
+    [
+      -65.067,
+      24.133
+    ],
+    [
+      -65.411,
+      23.912
+    ],
+    [
+      -65.713,
+      23.65
+    ],
+    [
+      -65.975,
+      23.348
+    ],
+    [
+      -66.196,
+      23.004
+    ],
+    [
+      -66.377,
+      22.616
+    ],
+    [
+      -66.518,
+      22.177
+    ],
+    [
+      -66.619,
+      21.675
+    ],
+    [
+      -66.68,
+      21.079
+    ],
+    [
+      -66.7,
+      20.137
+    ],
+    [
+      -66.7,
+      -39.163
+    ],
+    [
+      -66.68,
+      -40.105
+    ],
+    [
+      -66.619,
+      -40.701
+    ],
+    [
+      -66.518,
+      -41.203
+    ],
+    [
+      -66.377,
+      -41.642
+    ],
+    [
+      -66.196,
+      -42.03
+    ],
+    [
+      -65.975,
+      -42.374
+    ],
+    [
+      -65.713,
+      -42.676
+    ],
+    [
+      -65.411,
+      -42.938
+    ],
+    [
+      -65.067,
+      -43.159
+    ],
+    [
+      -64.679,
+      -43.34
+    ],
+    [
+      -64.24,
+      -43.481
+    ],
+    [
+      -63.738,
+      -43.582
+    ],
+    [
+      -63.142,
+      -43.643
+    ],
+    [
+      -62.2,
+      -43.663
+    ],
+    [
+      62.2,
+      -43.663
+    ],
+    [
+      63.142,
+      -43.643
+    ],
+    [
+      63.738,
+      -43.582
+    ],
+    [
+      64.24,
+      -43.481
+    ],
+    [
+      64.679,
+      -43.34
+    ],
+    [
+      65.067,
+      -43.159
+    ],
+    [
+      65.411,
+      -42.938
+    ],
+    [
+      65.713,
+      -42.676
+    ],
+    [
+      65.975,
+      -42.374
+    ],
+    [
+      66.196,
+      -42.03
+    ],
+    [
+      66.377,
+      -41.642
+    ],
+    [
+      66.518,
+      -41.203
+    ],
+    [
+      66.619,
+      -40.701
+    ],
+    [
+      66.68,
+      -40.105
+    ],
+    [
+      66.7,
+      -39.163
+    ],
+    [
+      66.7,
+      19.975
+    ],
+    [
+      66.695,
+      20.114
+    ],
+    [
+      66.681,
+      20.253
+    ],
+    [
+      66.656,
+      20.39
+    ],
+    [
+      66.623,
+      20.526
+    ],
+    [
+      66.579,
+      20.659
+    ],
+    [
+      66.527,
+      20.788
+    ],
+    [
+      56.735,
+      42.781
+    ],
+    [
+      56.53,
+      43.115
+    ],
+    [
+      56.246,
+      43.385
+    ],
+    [
+      55.902,
+      43.572
+    ],
+    [
+      55.521,
+      43.663
+    ],
+    [
+      55.13,
+      43.653
+    ],
+    [
+      54.755,
+      43.542
+    ],
+    [
+      39.741,
+      36.857
+    ],
+    [
+      39.645,
+      36.816
+    ],
+    [
+      39.547,
+      36.779
+    ],
+    [
+      39.448,
+      36.745
+    ],
+    [
+      39.348,
+      36.714
+    ],
+    [
+      39.247,
+      36.687
+    ],
+    [
+      39.145,
+      36.664
+    ],
+    [
+      22.156,
+      33.053
+    ],
+    [
+      22.054,
+      33.033
+    ],
+    [
+      21.95,
+      33.016
+    ],
+    [
+      21.846,
+      33.003
+    ],
+    [
+      21.742,
+      32.994
+    ],
+    [
+      21.637,
+      32.989
+    ],
+    [
+      21.533,
+      32.987
+    ],
+    [
+      5.099,
+      32.987
+    ],
+    [
+      4.71,
+      32.936
+    ],
+    [
+      4.349,
+      32.786
+    ],
+    [
+      4.038,
+      32.548
+    ],
+    [
+      3.8,
+      32.237
+    ],
+    [
+      3.65,
+      31.875
+    ],
+    [
+      3.599,
+      31.487
+    ],
+    [
+      3.599,
+      26.137
+    ],
+    [
+      3.547,
+      25.749
+    ],
+    [
+      3.398,
+      25.387
+    ],
+    [
+      3.159,
+      25.076
+    ],
+    [
+      2.849,
+      24.838
+    ],
+    [
+      2.487,
+      24.688
+    ]
+  ],
+  "switches": [
+    {
+      "name": "matrix_outer_bottom",
+      "col": "outer",
+      "row": "bottom",
+      "x": -55.0,
+      "z": 8.637,
+      "rotDeg": 0.0,
+      "isTall": false,
+      "isHomeDot": false,
+      "isHomingBar": false
+    },
+    {
+      "name": "matrix_outer_home",
+      "col": "outer",
+      "row": "home",
+      "x": -55.0,
+      "z": -8.363,
+      "rotDeg": 0.0,
+      "isTall": false,
+      "isHomeDot": false,
+      "isHomingBar": false
+    },
+    {
+      "name": "matrix_outer_top",
+      "col": "outer",
+      "row": "top",
+      "x": -55.0,
+      "z": -25.363,
+      "rotDeg": 0.0,
+      "isTall": false,
+      "isHomeDot": false,
+      "isHomingBar": false
+    },
+    {
+      "name": "matrix_pinky_bottom",
+      "col": "pinky",
+      "row": "bottom",
+      "x": -37.0,
+      "z": 8.637,
+      "rotDeg": 0.0,
+      "isTall": false,
+      "isHomeDot": false,
+      "isHomingBar": false
+    },
+    {
+      "name": "matrix_pinky_home",
+      "col": "pinky",
+      "row": "home",
+      "x": -37.0,
+      "z": -8.363,
+      "rotDeg": 0.0,
+      "isTall": false,
+      "isHomeDot": true,
+      "isHomingBar": false
+    },
+    {
+      "name": "matrix_pinky_top",
+      "col": "pinky",
+      "row": "top",
+      "x": -37.0,
+      "z": -25.363,
+      "rotDeg": 0.0,
+      "isTall": false,
+      "isHomeDot": false,
+      "isHomingBar": false
+    },
+    {
+      "name": "matrix_ring_bottom",
+      "col": "ring",
+      "row": "bottom",
+      "x": -19.0,
+      "z": 4.387,
+      "rotDeg": 0.0,
+      "isTall": false,
+      "isHomeDot": false,
+      "isHomingBar": false
+    },
+    {
+      "name": "matrix_ring_home",
+      "col": "ring",
+      "row": "home",
+      "x": -19.0,
+      "z": -12.613,
+      "rotDeg": 0.0,
+      "isTall": false,
+      "isHomeDot": true,
+      "isHomingBar": false
+    },
+    {
+      "name": "matrix_ring_top",
+      "col": "ring",
+      "row": "top",
+      "x": -19.0,
+      "z": -29.613,
+      "rotDeg": 0.0,
+      "isTall": false,
+      "isHomeDot": false,
+      "isHomingBar": false
+    },
+    {
+      "name": "matrix_middle_bottom",
+      "col": "middle",
+      "row": "bottom",
+      "x": -1.0,
+      "z": 1.837,
+      "rotDeg": 0.0,
+      "isTall": false,
+      "isHomeDot": false,
+      "isHomingBar": false
+    },
+    {
+      "name": "matrix_middle_home",
+      "col": "middle",
+      "row": "home",
+      "x": -1.0,
+      "z": -15.163,
+      "rotDeg": 0.0,
+      "isTall": false,
+      "isHomeDot": true,
+      "isHomingBar": false
+    },
+    {
+      "name": "matrix_middle_top",
+      "col": "middle",
+      "row": "top",
+      "x": -1.0,
+      "z": -32.163,
+      "rotDeg": 0.0,
+      "isTall": false,
+      "isHomeDot": false,
+      "isHomingBar": false
+    },
+    {
+      "name": "matrix_index_bottom",
+      "col": "index",
+      "row": "bottom",
+      "x": 17.0,
+      "z": 5.237,
+      "rotDeg": 0.0,
+      "isTall": false,
+      "isHomeDot": false,
+      "isHomingBar": false
+    },
+    {
+      "name": "matrix_index_home",
+      "col": "index",
+      "row": "home",
+      "x": 17.0,
+      "z": -11.763,
+      "rotDeg": 0.0,
+      "isTall": false,
+      "isHomeDot": true,
+      "isHomingBar": true
+    },
+    {
+      "name": "matrix_index_top",
+      "col": "index",
+      "row": "top",
+      "x": 17.0,
+      "z": -28.763,
+      "rotDeg": 0.0,
+      "isTall": false,
+      "isHomeDot": false,
+      "isHomingBar": false
+    },
+    {
+      "name": "matrix_inner_bottom",
+      "col": "inner",
+      "row": "bottom",
+      "x": 35.0,
+      "z": 5.237,
+      "rotDeg": 0.0,
+      "isTall": false,
+      "isHomeDot": false,
+      "isHomingBar": false
+    },
+    {
+      "name": "matrix_inner_home",
+      "col": "inner",
+      "row": "home",
+      "x": 35.0,
+      "z": -11.763,
+      "rotDeg": 0.0,
+      "isTall": false,
+      "isHomeDot": false,
+      "isHomingBar": false
+    },
+    {
+      "name": "matrix_inner_top",
+      "col": "inner",
+      "row": "top",
+      "x": 35.0,
+      "z": -28.763,
+      "rotDeg": 0.0,
+      "isTall": false,
+      "isHomeDot": false,
+      "isHomingBar": false
+    },
+    {
+      "name": "thumbs_inner_thumb_cluster",
+      "col": "inner_thumb",
+      "row": "cluster",
+      "x": 12.8485,
+      "z": 24.237,
+      "rotDeg": 0.0,
+      "isTall": false,
+      "isHomeDot": false,
+      "isHomingBar": false
+    },
+    {
+      "name": "thumbs_mid_thumb_cluster",
+      "col": "mid_thumb",
+      "row": "cluster",
+      "x": 32.4698,
+      "z": 26.2992,
+      "rotDeg": -12.0,
+      "isTall": false,
+      "isHomeDot": false,
+      "isHomingBar": false
+    },
+    {
+      "name": "thumbs_outer_thumb_cluster",
+      "col": "outer_thumb",
+      "row": "cluster",
+      "x": 52.9621,
+      "z": 28.5134,
+      "rotDeg": -24.0,
+      "isTall": true,
+      "isHomeDot": false,
+      "isHomingBar": false
+    }
+  ],
+  "diodes": [
+    {
+      "name": "D_matrix_outer_bottom",
+      "x": -63.75,
+      "z": 8.637,
+      "rotDeg": 0.0
+    },
+    {
+      "name": "D_matrix_outer_home",
+      "x": -63.75,
+      "z": -8.363,
+      "rotDeg": 0.0
+    },
+    {
+      "name": "D_matrix_outer_top",
+      "x": -63.75,
+      "z": -25.363,
+      "rotDeg": 0.0
+    },
+    {
+      "name": "D_matrix_pinky_bottom",
+      "x": -45.75,
+      "z": 8.637,
+      "rotDeg": 0.0
+    },
+    {
+      "name": "D_matrix_pinky_home",
+      "x": -45.75,
+      "z": -8.363,
+      "rotDeg": 0.0
+    },
+    {
+      "name": "D_matrix_pinky_top",
+      "x": -45.75,
+      "z": -25.363,
+      "rotDeg": 0.0
+    },
+    {
+      "name": "D_matrix_ring_bottom",
+      "x": -27.75,
+      "z": 4.387,
+      "rotDeg": 0.0
+    },
+    {
+      "name": "D_matrix_ring_home",
+      "x": -27.75,
+      "z": -12.613,
+      "rotDeg": 0.0
+    },
+    {
+      "name": "D_matrix_ring_top",
+      "x": -27.75,
+      "z": -29.613,
+      "rotDeg": 0.0
+    },
+    {
+      "name": "D_matrix_middle_bottom",
+      "x": -9.75,
+      "z": 1.837,
+      "rotDeg": 0.0
+    },
+    {
+      "name": "D_matrix_middle_home",
+      "x": -9.75,
+      "z": -15.163,
+      "rotDeg": 0.0
+    },
+    {
+      "name": "D_matrix_middle_top",
+      "x": -9.75,
+      "z": -32.163,
+      "rotDeg": 0.0
+    },
+    {
+      "name": "D_matrix_index_bottom",
+      "x": 8.25,
+      "z": 5.237,
+      "rotDeg": 0.0
+    },
+    {
+      "name": "D_matrix_index_home",
+      "x": 8.25,
+      "z": -11.763,
+      "rotDeg": 0.0
+    },
+    {
+      "name": "D_matrix_index_top",
+      "x": 8.25,
+      "z": -28.763,
+      "rotDeg": 0.0
+    },
+    {
+      "name": "D_matrix_inner_bottom",
+      "x": 26.25,
+      "z": 5.237,
+      "rotDeg": 0.0
+    },
+    {
+      "name": "D_matrix_inner_home",
+      "x": 26.25,
+      "z": -11.763,
+      "rotDeg": 0.0
+    },
+    {
+      "name": "D_matrix_inner_top",
+      "x": 26.25,
+      "z": -28.763,
+      "rotDeg": 0.0
+    },
+    {
+      "name": "D_thumbs_inner_thumb_cluster",
+      "x": 12.8485,
+      "z": 15.137,
+      "rotDeg": 90.0
+    },
+    {
+      "name": "D_thumbs_mid_thumb_cluster",
+      "x": 34.3618,
+      "z": 17.3981,
+      "rotDeg": 78.0
+    },
+    {
+      "name": "D_thumbs_outer_thumb_cluster",
+      "x": 56.6634,
+      "z": 20.2001,
+      "rotDeg": 66.0
+    }
+  ],
+  "mcu": {
+    "x": 54.9,
+    "z": -25.963,
+    "width": 18.0,
+    "length": 33.0,
+    "usbOverhang": 1.2,
+    "topEdgeZ": -43.663
+  },
+  "encoder": {
+    "x": 54.9,
+    "z": 2.637,
+    "bodyW": 12.0,
+    "bodyD": 12.5,
+    "knobDiameter": 14.0
+  },
+  "mountingHoles": [
+    {
+      "name": "Top-Left",
+      "x": -62.6,
+      "z": -39.563,
+      "radius": 1.1
+    },
+    {
+      "name": "Top-Right",
+      "x": 41.7,
+      "z": -40.163,
+      "radius": 1.1
+    },
+    {
+      "name": "Bottom-Left",
+      "x": -62.6,
+      "z": 20.537,
+      "radius": 1.1
+    },
+    {
+      "name": "Bottom-Middle",
+      "x": -0.6,
+      "z": 21.237,
+      "radius": 1.1
+    },
+    {
+      "name": "Right-Edge",
+      "x": 63.1,
+      "z": 14.137,
+      "radius": 1.1
+    }
+  ],
+  "topControls": {
+    "powerSwitch": {
+      "x": 18.0,
+      "z": -42.063
+    },
+    "resetButton": {
+      "x": 29.0,
+      "z": -41.863
+    }
+  }
+}
